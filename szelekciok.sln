@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.1.32421.90
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "20.feladat", "20.feladat\20.feladat.csproj", "{574FD9B1-2E3C-4F52-8DEE-C9DB73DF3C14}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "23.feladat", "23.feladat\23.feladat.csproj", "{3C4B3F7A-8A34-46FC-880F-B69F55DDEBF9}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{574FD9B1-2E3C-4F52-8DEE-C9DB73DF3C14}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{574FD9B1-2E3C-4F52-8DEE-C9DB73DF3C14}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{574FD9B1-2E3C-4F52-8DEE-C9DB73DF3C14}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{574FD9B1-2E3C-4F52-8DEE-C9DB73DF3C14}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C4B3F7A-8A34-46FC-880F-B69F55DDEBF9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C4B3F7A-8A34-46FC-880F-B69F55DDEBF9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C4B3F7A-8A34-46FC-880F-B69F55DDEBF9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C4B3F7A-8A34-46FC-880F-B69F55DDEBF9}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C0AEB154-F411-417D-821B-E5C2883A6ACE}
+	EndGlobalSection
+EndGlobal
